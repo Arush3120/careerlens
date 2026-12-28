@@ -1,0 +1,207 @@
+:root{
+  --cl-blue: #0d6efd;
+  --cl-bg: #f6f9ff;
+  --cl-muted: #6c7a90;
+  --cl-card-radius: 1rem;
+}
+
+body{
+  background: linear-gradient(180deg, var(--cl-bg) 0%, #ffffff 55%);
+}
+
+.cl-navbar{
+  background: linear-gradient(90deg, #0b5ed7 0%, #0d6efd 55%, #1eaaf7 115%);
+}
+
+.cl-navbar .navbar-brand{
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.cl-navbar .nav-link{
+  color: rgba(255,255,255,0.92);
+  border-radius: 0.75rem;
+  padding: 0.55rem 0.75rem;
+}
+
+.cl-navbar .nav-link:hover{
+  color: #ffffff;
+  background: rgba(255,255,255,0.12);
+}
+
+.cl-navbar .nav-link.active{
+  font-weight: 700;
+  color: #ffffff;
+  background: rgba(255,255,255,0.18);
+}
+
+.cl-hero{
+  padding: 3.75rem 0 2.25rem;
+}
+
+.cl-hero-shell{
+  border-radius: 1.5rem;
+  background:
+    radial-gradient(1000px 300px at 15% 5%, rgba(13,110,253,0.25) 0%, rgba(13,110,253,0) 60%),
+    radial-gradient(900px 280px at 95% 0%, rgba(30,170,247,0.23) 0%, rgba(30,170,247,0) 55%),
+    linear-gradient(180deg, rgba(13,110,253,0.95) 0%, rgba(13,110,253,0.82) 50%, rgba(11,94,215,0.92) 100%);
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.cl-hero-badge{
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.22);
+}
+
+.cl-features .cl-feature-card,
+.cl-card,
+.cl-form-card,
+.cl-empty-state{
+  border-radius: var(--cl-card-radius);
+}
+
+.cl-card{
+  border: 1px solid rgba(13,110,253,0.14);
+  box-shadow: 0 14px 34px rgba(13,110,253,0.12);
+  background: rgba(255,255,255,0.92);
+}
+
+.cl-form-card{
+  border: 1px solid rgba(13,110,253,0.14);
+  background: rgba(255,255,255,0.96);
+}
+
+.cl-empty-state{
+  border: 1px solid rgba(13,110,253,0.14);
+  background: rgba(255,255,255,0.96);
+  box-shadow: 0 14px 34px rgba(13,110,253,0.10);
+}
+
+.cl-description{
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.cl-feature-icon{
+  width: 48px;
+  height: 48px;
+  border-radius: 1rem;
+  background: rgba(13,110,253,0.12);
+  color: var(--cl-blue);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cl-footer{
+  color: var(--cl-muted);
+}
+
+.cl-footer a{
+  color: var(--cl-blue);
+  text-decoration: none;
+}
+
+.cl-footer a:hover{
+  text-decoration: underline;
+}
+
+/* Internships directory — professional layout (palette unchanged) */
+.cl-eyebrow{
+  letter-spacing: 0.12em;
+  font-size: 0.7rem;
+}
+
+.cl-page-title{
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #0f1f3a;
+}
+
+.cl-page-lead{
+  max-width: 42rem;
+  line-height: 1.55;
+}
+
+.cl-stat-pill{
+  border: 1px solid rgba(13,110,253,0.14);
+  border-radius: 0.9rem;
+  padding: 0.85rem 1rem;
+  background: rgba(255,255,255,0.88);
+  box-shadow: 0 8px 22px rgba(13,110,253,0.06);
+}
+
+.cl-stat-label{
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--cl-muted);
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.cl-stat-value{
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #0f1f3a;
+  line-height: 1.2;
+}
+
+.cl-stat-of{
+  font-size: 0.95rem;
+}
+
+.cl-internships-toolbar{
+  background: rgba(255,255,255,0.96);
+  border: 1px solid rgba(13,110,253,0.12) !important;
+}
+
+.cl-filter-chip{
+  border-radius: 999px;
+  border: 1px solid rgba(13,110,253,0.22);
+  color: #3d4f6b;
+  background: #fff;
+  padding: 0.35rem 0.85rem;
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.cl-filter-chip:hover{
+  border-color: rgba(13,110,253,0.45);
+  color: var(--cl-blue);
+  background: rgba(13,110,253,0.04);
+}
+
+.cl-filter-chip.active{
+  background: rgba(13,110,253,0.12);
+  border-color: rgba(13,110,253,0.35);
+  color: #0b5ed7;
+}
+
+.cl-internship-card .cl-card-title{
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: #0f1f3a;
+}
+
+.cl-duration-badge{
+  font-size: 0.72rem;
+  white-space: nowrap;
+}
+
+.cl-workmode-badge{
+  background: rgba(13,110,253,0.08);
+  color: #0b5ed7;
+  border: 1px solid rgba(13,110,253,0.2);
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.cl-no-match{
+  color: #3d4f6b;
+}
+

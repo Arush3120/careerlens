@@ -1,0 +1,84 @@
+@model Internship
+
+@{
+    ViewData["Title"] = "Add Internship";
+}
+
+<div class="row justify-content-center">
+    <div class="col-12 col-lg-8">
+        <div class="cl-form-card card shadow-sm">
+            <div class="card-body p-4 p-md-5">
+                <div class="mb-4">
+                    <h1 class="h3 mb-1">Add Internship</h1>
+                    <p class="text-muted mb-0">Provide the details recruiters and students need.</p>
+                </div>
+
+                <form asp-action="Create" method="post">
+                    @Html.AntiForgeryToken()
+
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                    <div class="mb-3">
+                        <label asp-for="Title" class="form-label"></label>
+                        <input asp-for="Title" class="form-control" autocomplete="off" />
+                        <span asp-validation-for="Title" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Company" class="form-label"></label>
+                        <input asp-for="Company" class="form-control" autocomplete="off" />
+                        <span asp-validation-for="Company" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Location" class="form-label"></label>
+                        <input asp-for="Location" class="form-control" autocomplete="off" />
+                        <span asp-validation-for="Location" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="WorkMode" class="form-label"></label>
+                        <select asp-for="WorkMode" class="form-select">
+                            <option>Remote</option>
+                            <option>Hybrid</option>
+                            <option>On-site</option>
+                        </select>
+                        <span asp-validation-for="WorkMode" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Duration" class="form-label"></label>
+                        <input asp-for="Duration" class="form-control" placeholder="e.g. 10–12 weeks" autocomplete="off" />
+                        <span asp-validation-for="Duration" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="FocusArea" class="form-label"></label>
+                        <input asp-for="FocusArea" class="form-control" placeholder="e.g. Engineering, Design, Finance" autocomplete="off" />
+                        <span asp-validation-for="FocusArea" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Description" class="form-label"></label>
+                        <textarea asp-for="Description" class="form-control" rows="5"></textarea>
+                        <span asp-validation-for="Description" class="text-danger small"></span>
+                    </div>
+
+                    <div class="d-flex flex-column flex-sm-row gap-2 gap-sm-3 mt-4">
+                        <button type="submit" class="btn btn-primary btn-lg shadow-sm">
+                            Create Internship
+                        </button>
+                        <a asp-action="Index" class="btn btn-outline-secondary btn-lg">
+                            Cancel
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}
+
